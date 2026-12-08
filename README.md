@@ -6,7 +6,7 @@ Uma skill em português que ajuda a organizar as finanças pessoais em reais: or
 
 Planilha de gastos abandonada em março, IPVA que pega de surpresa todo janeiro, fatura no rotativo sem saber por onde começar. A skill Controle Financeiro faz o Claude organizar as suas contas com você, em reais e com as particularidades do Brasil: 13º, IPVA, IPTU, parcelas "sem juros" e renda variável. Ela monta o orçamento do mês, mostra para onde o dinheiro está indo, transforma uma meta em valor mensal e prazo, e compara caminhos para quitar dívidas mostrando quanto de juros você paga em cada um.
 
-Peça para a IA instalar a skill neste link: https://github.com/SEU-USUARIO/controle-financeiro
+Peça para a IA instalar a skill neste link: https://github.com/sidneyPaz/controle-financeiro
 
 Depois use o comando `/controle-financeiro` e conte o que você quer organizar, ou só peça ajuda com orçamento, gastos, metas ou dívidas.
 
@@ -28,7 +28,7 @@ Depois use o comando `/controle-financeiro` e conte o que você quer organizar, 
 
 ## Como instalar
 
-**Pedindo para a IA:** em um agente que aceita skills (Claude Code, Cowork e outros), peça: "instale a skill deste link: https://github.com/SEU-USUARIO/controle-financeiro".
+**Pedindo para a IA:** em um agente que aceita skills (Claude Code, Cowork e outros), peça: "instale a skill deste link: https://github.com/sidneyPaz/controle-financeiro".
 
 **Manualmente no Claude Code:** copie a pasta `skills/controle-financeiro` para `~/.claude/skills/`.
 
